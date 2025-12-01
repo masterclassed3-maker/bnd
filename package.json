@@ -8,6 +8,7 @@
     "start": "next start"
   },
   "dependencies": {
+    "ethers": "^6.15.0",
     "next": "latest",
     "react": "latest",
     "react-dom": "latest"
